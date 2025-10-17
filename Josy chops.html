@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Josy Chops WebApp</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Slackey&family=Fredericka+the+Great&family=Bundle&display=swap" rel="stylesheet">
+</head>
+<style> 
+body {
+  margin: 0;
+  font-family: 'Bundle', sans-serif;
+  background-color: #BBDEDF;
+  color: #333;
+}
+
+nav {
+  background-color: #FFD700; /* yellow */
+  padding: 1rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  font-family: 'Fredericka the Great', cursive;
+  cursor: pointer;
+  color: #1E90FF; /* blue */
+  transition: color 0.3s;
+}
+
+nav ul li:hover,
+nav ul li.active {
+  color: #FF0000; /* red when active or hover */
+}
+
+header,
+section {
+  padding: 2rem;
+  text-align: center;
+}
+
+h1 {
+  font-family: 'Slackey', cursive;
+  font-size: 3rem;
+  color: #FF0000;
+  margin-bottom: 0.5rem;
+}
+
+h2, h3 {
+  font-family: 'Fredericka the Great', cursive;
+}
+
+h2 {
+  font-size: 2rem;
+  color: #1E90FF;
+}
+
+h3 {
+  font-size: 1.4rem;
+  color: #808080;
+}
+
+.carousel {
+  display: flex;
+  overflow-x: auto;
+  gap: 1rem;
+  scroll-behavior: smooth;
+  padding: 1rem 0;
+}
+
+.carousel img {
+  height: 200px;
+  border-radius: 10px;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.carousel img:hover {
+  transform: scale(1.05);
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  margin-top: 1rem;
+}
+
+.grid img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+footer {
+  background-color: #FFD700;
+  padding: 1rem;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Hide pages by default */
+.page {
+  display: none;
+}
+
+.page.active {
+  display: block;
+}
+  </style>
+<body>
+
+  <nav>
+    <ul>
+      <li data-page="home" class="active">Home</li>
+      <li data-page="menu">Menu</li>
+      <li data-page="about">About</li>
+      <li data-page="contact">Contact</li>
+    </ul>
+  </nav>
+
+  <main id="app">
+    <!-- Content will be injected here by JS -->
+  </main>
+
+  <footer>
+    <p>© 2025 Josy Chops | Contact: josychops@gmail.com</p>
+  </footer>
+
+  <script src="app.js"></script>
+    <header>
+      <h1>Welcome to Josy Chops</h1>
+      <h2>Delicious Pastries & More</h2>
+    </header>
+    <section class="carousel-section">
+      <div class="carousel">
+        <img src="Images/Cake.jpg" alt="Cake">
+        <img src="Images/Small chops.jpg" alt="Small Chops">
+        <img src="Images/Cake 1.jpg" alt="Meat Pie">
+        <img src="Images/Cake 2.jpg" alt="Cake">
+      </div>
+    </section>
+    <section>
+      <h2>Our Menu</h2>
+      <div class="grid">
+        <div>
+          <img src="Images/Cake.jpg" alt="Cake">
+          <h3>Chicken Delicacy</h3>
+        </div>
+        <div>
+          <img src="Images/Small chops.jpg" alt="Small Chops">
+          <h3>Small Chops</h3>
+        </div>
+        <div>
+          <img src="Images/Cake 1.jpg" alt="Cake 1">
+          <h3>Meat Pie</h3>
+        </div>
+        <div>
+          <img src="Images/Cake 2.jpg" alt="Cake 2">
+          <h3>Cake</h3>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2>About Us</h2>
+</body>
+</html>
+
